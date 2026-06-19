@@ -1,5 +1,11 @@
 #include <bits/stdc++.h>
 using namespace std;
+void DisplayMap(map<int,int>&mpp){
+    cout<<"Map has the following: "<<"\n";
+            for(auto it: mpp){
+                cout<<it.first<<"--->"<<it.second<<"\n";
+            }
+}
 int main(){
     int n;
     cout<<"Enter the number of cells: ";
@@ -31,10 +37,12 @@ int main(){
                 }
             }
             
-            cout<<"Map has the following: "<<"\n";
-            for(auto it: mpp){
-                cout<<it.first<<"--->"<<it.second<<"\n";
-            }
+            // cout<<"Map has the following: "<<"\n";
+            // for(auto it: mpp){
+            //     cout<<it.first<<"--->"<<it.second<<"\n";
+            // }
+            
+            
         }
         int idx[n];
         int k=0;
@@ -47,7 +55,9 @@ int main(){
                     continue;
                 }
             }
+            cout<<"No. of cells with "<< val <<" no. of blocks is: "<<k<<"\n";
         }
+        DisplayMap(mpp);
         cout<<"Enter 1 to continue and 0 to quit: ";
         cin>>choice;
     }while(choice==1);
